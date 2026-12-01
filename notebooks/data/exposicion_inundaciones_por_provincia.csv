@@ -1,0 +1,33 @@
+provincia,region,alertas_rojas,pma_riesgo_alto,indice_exposicion,nivel
+Distrito Nacional,Ozama,10,0,10,Alta
+Santo Domingo,Ozama,10,1,11,Alta
+San Cristóbal,Valdesia,9,0,9,Alta
+Peravia,Valdesia,7,1,8,Alta
+Azua,Valdesia,7,1,8,Alta
+San José de Ocoa,Valdesia,7,0,7,Alta
+Barahona,Enriquillo,7,1,8,Alta
+Bahoruco,Enriquillo,2,1,3,Baja
+Independencia,Enriquillo,2,0,2,Baja
+Pedernales,Enriquillo,6,0,6,Media
+San Juan,El Valle,4,0,4,Media
+Elías Piña,El Valle,2,0,2,Baja
+San Pedro de Macorís,Higuamo,8,0,8,Alta
+Monte Plata,Higuamo,7,0,7,Alta
+Hato Mayor,Higuamo,5,0,5,Media
+La Altagracia,Yuma,5,0,5,Media
+La Romana,Yuma,6,0,6,Media
+El Seibo,Yuma,5,0,5,Media
+Santiago,Cibao Norte,0,1,1,Baja
+Puerto Plata,Cibao Norte,3,0,3,Baja
+Espaillat,Cibao Norte,2,0,2,Baja
+La Vega,Cibao Sur,3,1,4,Media
+Monseñor Nouel,Cibao Sur,3,0,3,Baja
+Sánchez Ramírez,Cibao Sur,5,1,6,Media
+Duarte,Cibao Nordeste,5,1,6,Media
+María Trinidad Sánchez,Cibao Nordeste,5,1,6,Media
+Hermanas Mirabal,Cibao Nordeste,1,0,1,Baja
+Samaná,Cibao Nordeste,5,0,5,Media
+Valverde,Cibao Noroeste,0,1,1,Baja
+Montecristi,Cibao Noroeste,1,1,2,Baja
+Dajabón,Cibao Noroeste,0,0,0,Baja
+Santiago Rodríguez,Cibao Noroeste,0,0,0,Baja
